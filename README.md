@@ -4,6 +4,8 @@
 
 Argos watches your ML training runs for you. When a run breaks, it FaceTimes you, shares your laptop screen live on the call, explains what went wrong, and applies the fix once you say yes.
 
+Built using - https://chert.dev/
+
 > Named after Odysseus's dog, who waited 20 years and was the first to recognize his master when he came home.
 
 ## How it works
